@@ -1,14 +1,21 @@
 Video labeling tool for YOLO
 
-# Installation
->  pip install yolobel
+# Install in local
 
-# How to use?
+Install dependences
 
-![How To Use](https://github.com/enisgetmez/Yolobel/blob/main/gif/yolobel.gif)
+    pip install setuptools wheel
 
-![How To Use](https://github.com/enisgetmez/Yolobel/blob/main/gif/cat.gif)
+Generate package (it will create /dist and /build directories):
+
+    python setup.py sdist bdist_wheel
+ Esto genera una carpeta dist/ y build/  con algo como:
+
+Install local 
+
+    pip install .
 
 
-enis@enisgetmez.com
-https://enisgetmez.com/blog/
+# TO DO
+
+Installation from reposotory remote (TODO)

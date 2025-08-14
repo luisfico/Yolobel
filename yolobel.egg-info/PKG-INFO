@@ -1,4 +1,4 @@
-Metadata-Version: 2.1
+Metadata-Version: 2.4
 Name: yolobel
 Version: 0.0.3
 Summary: Video and Image labeling tool for YOLO
@@ -6,9 +6,6 @@ Home-page: https://github.com/enisgetmez
 Author: Enis Getmez
 Author-email: enis@enisgetmez.com
 License: MIT
-Description: Video and Image labeling tool for YOLO
-        https://github.com/enisgetmez
-Platform: UNKNOWN
 Classifier: License :: OSI Approved :: MIT License
 Classifier: Programming Language :: Python :: 3
 Classifier: Programming Language :: Python :: 3.6
@@ -16,3 +13,29 @@ Classifier: Programming Language :: Python :: 3.7
 Classifier: Programming Language :: Python :: 3.8
 Classifier: Programming Language :: Python :: 3.9
 Description-Content-Type: text/markdown
+Requires-Dist: numpy
+Requires-Dist: opencv-python
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: license
+Dynamic: requires-dist
+Dynamic: summary
+
+Video labeling tool for YOLO
+
+# Installation
+>  pip install yolobel
+
+# How to use?
+
+![How To Use](https://github.com/enisgetmez/Yolobel/blob/main/gif/yolobel.gif)
+
+![How To Use](https://github.com/enisgetmez/Yolobel/blob/main/gif/cat.gif)
+
+
+enis@enisgetmez.com
+https://enisgetmez.com/blog/

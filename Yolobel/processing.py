@@ -21,7 +21,12 @@ def video_proc(input_vid):
                 ok, frame = video.read()
                 ok, rectangle = tracker.update(frame)
                 if ok:
-                    w,h = np.size(frame, 0),np.size(frame, 1)
+                    
+                    #Devuelve el número total de elementos en la dimensión 0, pero no necesariamente el ancho y alto de la imagen. 
+                    #w,h = np.size(frame, 0),np.size(frame, 1)
+                    #En OpenCV, la forma correcta de obtener las dimensiones de un frame es:
+                    h, w = frame.shape[:2]
+                    
                     point1 = (int(rectangle[0]), int(rectangle[1]))
                     point2 = (int(rectangle[0] + rectangle[2]),
                           int(rectangle[1] + rectangle[3]))
