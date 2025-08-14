@@ -1,13 +1,13 @@
 from yolobel import enums
 import cv2
-def yolo_calculator(point1,point2,w,h,rectangle):
+def yolo_calculator(point1,point2,w,h,rectangle,class_number):
     centre = [0.5*(point1[0]+point2[0])/w, 0.5*(point1[1]+point2[1])/h]
     #centre = [0.5*(point1[1]+point2[1])/w, 0.5*(point1[0]+point2[0])/h]
     width, height = (rectangle[2]/w, rectangle[3]/h)
     #width, height = (rectangle[3]/w, rectangle[2]/h)
-    class_number=1
-    #yolo_result = (f'{class_number} {centre[0]:.6f} {centre[1]:.6f} {width:.6f} {height:.6f}\n')
-    yolo_result = (f'{centre[0]:.6f} {centre[1]:.6f} {width:.6f} {height:.6f}\n')
+    #class_number=-1
+    yolo_result = (f'{class_number} {centre[0]:.6f} {centre[1]:.6f} {width:.6f} {height:.6f}\n')
+    #yolo_result = (f'{centre[0]:.6f} {centre[1]:.6f} {width:.6f} {height:.6f}\n')
     return yolo_result
 
 def save_out(yolo_result,frame):

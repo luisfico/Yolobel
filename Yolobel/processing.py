@@ -2,7 +2,7 @@ import cv2
 import numpy as np
 from yolobel import vidbox
 from yolobel import enums
-def video_proc(input_vid):
+def video_proc(input_vid,class_number):
     tracker = cv2.TrackerKCF_create()
     video = cv2.VideoCapture(input_vid)
     process = False
@@ -30,7 +30,7 @@ def video_proc(input_vid):
                     point1 = (int(rectangle[0]), int(rectangle[1]))
                     point2 = (int(rectangle[0] + rectangle[2]),
                           int(rectangle[1] + rectangle[3]))
-                    vidbox.save_out(vidbox.yolo_calculator(point1,point2,w,h,rectangle),frame)
+                    vidbox.save_out(vidbox.yolo_calculator(point1,point2,w,h,rectangle,class_number),frame)
                     cv2.rectangle(frame, point1, point2, (0,0,255), 2, 2)
                     
 

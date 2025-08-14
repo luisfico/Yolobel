@@ -3,3 +3,4 @@ out_count = 0
 out_directory = 0
 out_name = 0
 yolo_result = 0
+class_number = 0

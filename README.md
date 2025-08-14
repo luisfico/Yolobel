@@ -9,7 +9,6 @@ Install dependences
 Generate package (it will create /dist and /build directories):
 
     python setup.py sdist bdist_wheel
- Esto genera una carpeta dist/ y build/  con algo como:
 
 Install local 
 

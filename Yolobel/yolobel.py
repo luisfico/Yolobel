@@ -23,6 +23,7 @@ def savefile():
 
 def run_video():
 	global input_file_txt
+	global class_number_txt
 	global save_file_txt
 	global out_name_txt
 	try:
@@ -31,13 +32,15 @@ def run_video():
 		enums.input_vid = str(input_file_txt.get("1.0",END).replace("\n",""))
 	enums.out_directory = str(save_file_txt.get("1.0",END)).replace("\n","")
 	enums.out_name = str(out_name_txt.get("1.0",END)).replace("\n","")
-	processing.video_proc(enums.input_vid)
+	enums.class_number = str(class_number_txt.get("1.0",END)).replace("\n","")
+	#processing.video_proc(enums.input_vid,class_number_txt)
+	processing.video_proc(enums.input_vid,enums.class_number)
 
 
 def register_window():
 	register = Tk()
 	register.title("Configuration")
-	register.geometry("400x350")
+	register.geometry("400x450")
 
 ########################open########################
 	label = Label(register,text="Video file or camera port")
@@ -67,6 +70,7 @@ def register_window():
 	save_file_btn = Button(text = "Select save directory",command=savefile,width=53,height=1)
 	save_file_btn.pack()
 	save_file_btn.place(x=5,y=160)
+
 ########################Run########################
 
 	label3 = Label(register,text="Out Name")
@@ -86,4 +90,21 @@ def register_window():
 	info_label.pack()
 	info_label.place(x=5,y=290)
 
+
+########################Classtype########################
+
+	label4 = Label(register,text="Number Class")
+	label4.pack()
+	label4.place(x=5,y=320)
+
+	global class_number_txt
+	class_number_txt = Text(width = 50,height = 1)
+	class_number_txt.pack()
+	class_number_txt.place(x =5,y=350)
+
+
+################################################
+
 	register.mainloop()
+
+
